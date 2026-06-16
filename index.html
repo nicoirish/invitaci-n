@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Pau 🌸</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Lato:wght@300;400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    background: #fdf6f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    font-family: 'Lato', sans-serif;
+  }
+
+  .page {
+    width: min(560px, 95vw);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .card-main {
+    background: #fffaf7;
+    border: 1px solid #e8d5c4;
+    border-radius: 18px;
+    padding: 2.4rem 2.2rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-main::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #e8b4c8 0%, #c9956a 50%, #e8b4c8 100%);
+    border-radius: 18px 18px 0 0;
+  }
+
+  .deco-top {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1.4rem;
+    font-size: 18px;
+  }
+
+  .invite-label {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: #c9956a;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .invite-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #3d2314;
+    line-height: 1.2;
+    margin-bottom: 1.6rem;
+  }
+
+  .invite-title em {
+    color: #c45a7a;
+    font-style: italic;
+  }
+
+  .drinks-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .drink-card {
+    flex: 1;
+    background: #fff8f4;
+    border: 1px solid #edd5c0;
+    border-radius: 12px;
+    padding: 1rem 1rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .drink-icon {
+    font-size: 2rem;
+    line-height: 1;
+  }
+
+  .drink-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.88rem;
+    color: #5a3220;
+    text-align: center;
+    font-style: italic;
+  }
+
+  .drink-for {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: #b07a5a;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  .time-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 1.4rem;
+  }
+
+  .time-badge {
+    background: #fdeef5;
+    border: 1px solid #f4c2d0;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    color: #c45a7a;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .time-text {
+    font-size: 13px;
+    color: #a07060;
+    font-weight: 300;
+  }
+
+  .card-side {
+    background: #fff8f4;
+    border: 1px solid #e8d5c4;
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .side-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .side-label {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: #c9956a;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  .side-text {
+    font-size: 12.5px;
+    color: #5a3a28;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .side-text strong {
+    font-weight: 700;
+    color: #3d2314;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="card-main">
+    <div class="deco-top">🌸 ☕ 🌷</div>
+    <p class="invite-label">una invitación especial</p>
+    <h1 class="invite-title">mañanita a las 4pm,<br><em>¿tomamos algo juntos?</em></h1>
+
+    <div class="drinks-row">
+      <div class="drink-card">
+        <div class="drink-icon">🥤</div>
+        <p class="drink-name">sodita fresquita</p>
+        <p class="drink-for">para ti</p>
+      </div>
+      <div class="drink-card">
+        <div class="drink-icon">🍫</div>
+        <p class="drink-name">frappe de chocolate</p>
+        <p class="drink-for">para mí</p>
+      </div>
+    </div>
+
+    <div class="time-row">
+      <span class="time-badge">4:00 pm</span>
+      <span class="time-text">cuando llegues a casita 🏠</span>
+    </div>
+  </div>
+
+  <div class="card-side">
+    <div class="side-icon">✨</div>
+    <div>
+      <p class="side-label">datico extra mi niña cachetes <3 </p>
+      <p class="side-text">y para la ocasión estreno la <strong>ropita nueva</strong> que me llegó — así que hoy te toca aceptar c:</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
